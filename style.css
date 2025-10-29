@@ -1,0 +1,521 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.nav-container {
+    display: flex;
+    background-color: #081f44;
+    height: 60px;
+    margin-bottom: 0px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    background-color: #081f44;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 300;
+    font-size: 30px;
+    padding: 14px 16px;
+    width: 80%;
+}
+
+
+ul li a {
+    color: white;
+    padding-right: 80px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    /* background-color: #111111; */
+    color: #2587a8;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Float three columns side by side */
+.column {
+    width: 25%;
+    padding: 0 10px;
+}
+
+
+/* Remove extra left and right margins, due to padding */
+.row {
+    margin: 0 -5px;
+}
+
+
+/* Responsive columns */
+@media screen and (max-width: 600px) {
+    .column {
+        width: 100%;
+        /* display: block;
+    margin-bottom: 20px; */
+    }
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    /* Centers items horizontally */
+    align-items: center;
+    /* Centers items vertically (if container has defined height) */
+    height: 500px;
+    gap: 80px;
+    /* Adds space between cards */
+    margin-top: 100px;
+}
+
+
+.card-container1 {
+    display: flex;
+    justify-content: center;
+    /* Centers items horizontally */
+    align-items: center;
+    /* Centers items vertically (if container has defined height) */
+    height: 500px;
+    gap: 80px;
+    /* Adds space between cards */
+    margin-top: 30px;
+}
+
+
+.card-container2 {
+    display: flex;
+    justify-content: center;
+    /* Centers items horizontally */
+    align-items: center;
+    /* Centers items vertically (if container has defined height) */
+    height: 500px;
+    gap: 80px;
+    /* Adds space between cards */
+}
+
+
+.card {
+    box-shadow: 0 4px 20px 0 rgba(131, 131, 131, 0.2);
+    /* transition: 0.3s; */
+    transition: background-color 0.3s ease, transform 0.2s;
+    width: 350px;
+    height: 440px;
+    /* border-radius: 10px; */
+}
+
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s;
+
+}
+
+.container {
+    padding: 2px 16px;
+}
+
+
+/*for button*/
+.button-class {
+    background-color: #2587a8;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    /* display: inline-block; */
+    font-size: 16px;
+    /* margin: 4px 2px; */
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(74, 144, 226, 0.4);
+}
+
+.button-class:hover {
+    background-color: #155664;
+    transform: translateY(-2px);
+}
+
+.firstcontainer {
+    background-color: rgb(16, 28, 42);
+}
+
+/*form*/
+form {
+    border-radius: 5px;
+    background-color: #f1f1f1;
+    padding: 20px;
+    width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+
+label {
+    display: block;
+}
+
+
+input[type=text],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    /* display: inline-block; */
+    border: 1px solid #e9e8e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+input[type=email],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    /* display: inline-block; */
+    border: 1px solid #e9e8e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=number],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    /* display: inline-block; */
+    border: 1px solid #e9e8e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+input[type=submit] {
+    width: 180px;
+    background-color: #2587a8;
+    color: white;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+input[type=submit]:hover {
+    background-color: #155664;
+}
+
+.req {
+    color: red;
+}
+
+
+.top-left {
+    position: absolute;
+    top: 100px;
+    left: 16px;
+    color: white;
+    font-size: 80px;
+}
+
+.topleftsecond {
+    position: absolute;
+    top: 240px;
+    left: 16px;
+    color: white;
+    font-size: 40px;
+    text-align: left;
+    font-weight: bolder;
+}
+
+.topleftthird {
+    position: absolute;
+    top: 400px;
+    left: 16px;
+    color: white;
+    font-size: 30px;
+    text-align: left;
+    font-weight: 400;
+}
+
+.topleftfourth {
+    position: absolute;
+    top: 550px;
+    left: 16px;
+    font-size: 20px;
+    color: white;
+    vertical-align: middle;
+}
+
+.topleftfifth {
+    position: absolute;
+    top: 550px;
+    left: 240px;
+    font-size: 20px;
+    color: white;
+}
+
+
+.buttonlogocontent {
+    background-color: #2587a8;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.buttonlogocontent:hover {
+    background-color: #155664;
+}
+
+.buttonlogin {
+    background-color: #2587a8;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin-right: 20px;
+    /* margin-bottom: 40px; */
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.buttonlogin:hover {
+    background-color: #155664;
+}
+
+.featurehighlight1 {
+    background-color: #b3e0f0;
+    border-radius: 30px;
+    padding: 50px;
+    height: 400px;
+    margin-top: 100px;
+}
+
+.featurehighlight1 h2 {
+    font-size: 2.5em;
+    /* color: #2587a8;  */
+    /* A vibrant, modern blue for the heading */
+    color: #081f44;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+
+.featurehighlight1 p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.featurehighlight1 .cta-button {
+    display: inline-block;
+    background-color: #2587a8;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s;
+    box-shadow: 0 4px 15px rgba(74, 144, 226, 0.4);
+}
+
+.featurehighlight1 .cta-button:hover {
+    background-color: #155664;
+    transform: translateY(-2px);
+    /* Slight lift on hover */
+}
+
+/* Footer */
+
+/* --- CSS Variables to match the Header/Hero --- */
+:root {
+    --bg-dark: #0f1c2d;
+    /* Primary dark background */
+    --text-light: #e0e0e0;
+    /* Light text color */
+    --border-color-subtle: #3e4c5b;
+    /* Subtle line color */
+}
+
+/* --- Footer Container Styling --- */
+footer {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    font-family: 'Arial', sans-serif;
+    padding: 50px 0 20px 0;
+    /* Use the blue from the header for the main divider line */
+    border-top: 5px solid var(--accent-blue);
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+/* --- Section Styling --- */
+.footer-section {
+    min-width: 200px;
+    margin-bottom: 20px;
+
+}
+
+/* Logo and Tagline */
+.footer-logo-text {
+    font-size: 1.8em;
+    color: var(--accent-magenta);
+    /* Highlight logo with magenta */
+    margin-bottom: 5px;
+    /* Neon effect to match the hero image vibe */
+    text-shadow: 0 0 8px rgba(255, 51, 204, 0.6);
+}
+
+.tagline {
+    color: #2587a8;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* Section Headings */
+.footer-section h3 {
+    /* color: var(--text-light); */
+    color:white;
+    margin-bottom: 15px;
+    font-size: 1.25em;
+    border-bottom: 2px solid var(--accent-blue);
+    /* Underline with secondary color */
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+/* Links Styling (General) */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    background-color: #2587a8;
+}
+
+.footer-section li {
+    margin-bottom: 8px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.footer-section a {
+    /* color: var(--text-faded); */
+    color:white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: var(--accent-magenta);
+    /* Highlight on hover */
+    text-shadow: 0 0 5px var(--accent-magenta);
+    /* Subtle glow on hover */
+}
+
+/* --- Connect Section (Social Icons & Button) --- */
+.social-icons a {
+    display: inline-block;
+    font-size: 1.8em;
+    margin-right: 15px;
+    /* Color the icons magenta */
+    color: var(--accent-magenta);
+    transition: transform 0.2s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.15);
+}
+
+.contact-btn {
+    display: block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #2587a8;
+    color: #ffffff;
+    /* Dark text on bright button */
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    /* Stronger neon effect for the primary call-to-action */
+    /* box-shadow: 0 0 12px var(--accent-magenta);  */
+}
+
+.contact-btn:hover {
+    background-color: #155664;
+    color: #ffffff;
+    /* box-shadow: 0 0 20px var(--accent-magenta);  */
+}
+
+/* --- Bottom Copyright Bar --- */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 30px;
+    border-top: 1px solid var(--border-color-subtle);
+    font-size: 0.85em;
+    /* color: var(--text-faded); */
+    color:white;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 90%;
+        min-width: auto;
+    }
+
+    .footer-section h3 {
+        /* Center the underlined heading */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-section ul {
+        /* Keep list links centered */
+        /* display: inline-block; */
+        display: flex;
+    }
+
+}
